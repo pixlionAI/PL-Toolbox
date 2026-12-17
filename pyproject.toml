@@ -1,0 +1,15 @@
+[project]
+name = "PixLion-Toolbox"
+description = "ComfyUI PixLion 工具箱，集合图像处理、提示词、显存优化等常用节点，持续更新中……"
+version = "1.9.0"
+license = { file = "LICENSE" }
+
+[project.urls]
+Repository = "https://github.com/pixlionAI/PixLion-Toolbox"
+
+[tool.comfy]
+PublisherId = "pixlion"
+DisplayName = "🦁 PixLion-Toolbox"
+Icon = ""
+Banner = ""
+
